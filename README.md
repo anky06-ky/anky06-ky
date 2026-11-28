@@ -36,7 +36,7 @@ class AnKy:
 
 <img align="right" width="340" src="./assets/neural-net.svg" alt="animated neural network" />
 
-- 📄 **Co-author of 2 research papers** — a single-cell clustering benchmark (**ISRSD 2026**, arXiv) and SAM + LoRA polyp segmentation (accepted at **ICEEIS 2026**)
+- 📄 **Co-author of 2 research papers** — a single-cell clustering benchmark (**ISRSD 2026**, arXiv) and SAM + LoRA polyp segmentation (**ICEEIS 2026**, 2nd author)
 - 🔬 Student researcher in Van Lang University's **NCKHSV** student scientific research program
 - 🏆 Competed in the **Vietnam Student AI Olympiad 2025** (Southern Region) with team *Crucial*
 - 🔭 Building AI projects across **vision, language and recommendation**
@@ -91,17 +91,19 @@ class AnKy:
 <br/>
 
 <p align="center">
-  <img src="./assets/sam-card.svg" width="100%" alt="Boundary-Guided LoRA Adaptation of SAM for Robust Cross-Dataset Polyp Segmentation — accepted at ICEEIS 2026" />
+  <img src="./assets/sam-card.svg" width="100%" alt="Boundary-Guided LoRA Adaptation of SAM for Robust Cross-Dataset Polyp Segmentation — presented at ICEEIS 2026" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ICEEIS_2026-Accepted-2ea043?style=flat-square" />
+  <img src="https://img.shields.io/badge/ICEEIS_2026-Presented-6a4fc7?style=flat-square" />
+  <img src="https://img.shields.io/badge/Paper-No._181-8e6fd1?style=flat-square" />
   <img src="https://img.shields.io/badge/Segment_Anything-LoRA-8e6fd1?style=flat-square" />
   <img src="https://img.shields.io/badge/Medical_Imaging-Polyp_Segmentation-b39ddb?style=flat-square" />
 </p>
 
 > Adapts the **Segment Anything Model (SAM)** with **boundary-guided LoRA** fine-tuning for polyp segmentation that stays
-> robust across datasets. *Paper link coming soon.*
+> robust across datasets. Presented at the *1st International Conference on Electrical, Electronics and Intelligent Systems*
+> (ICEEIS 2026), Ho Chi Minh City. *Paper link coming soon.*
 
 ### 🏅 Competitions
 
