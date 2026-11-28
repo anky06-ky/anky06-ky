@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#15102a"/><stop offset="1" stop-color="#0d1117"/>
+  </linearGradient>
+  <linearGradient id="border" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+    <stop offset="0" stop-color="#6a4fc7"/><stop offset=".5" stop-color="#d1c4e9"/><stop offset="1" stop-color="#6a4fc7"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="6s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" x2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="clip"><rect x="2" y="2" width="876" height="192" rx="16"/></clipPath>
+</defs>
+<style>
+  .t  { font:700 19px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#ffffff }
+  .s  { font:400 13.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#c9d1d9 }
+  .me { font:700 13.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#d1c4e9 }
+  .m  { font:600 12px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#b39ddb }
+  .tag { font:700 11px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#ffffff; letter-spacing:1.5px }
+  .in { }
+  @keyframes in { from {opacity:0; transform:translateY(8px)} to {opacity:1; transform:translateY(0)} }
+</style>
+<rect x="2" y="2" width="876" height="192" rx="16" fill="url(#bg)" stroke="url(#border)" stroke-width="2.5"/>
+<g clip-path="url(#clip)">
+  <circle cx="728" cy="146" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="4.0s" begin="2.8s" repeatCount="indefinite"/></circle><circle cx="775" cy="170" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.5s" begin="1.4s" repeatCount="indefinite"/></circle><circle cx="805" cy="139" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.4s" begin="1.5s" repeatCount="indefinite"/></circle><circle cx="799" cy="96" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.3s" begin="2.9s" repeatCount="indefinite"/></circle><circle cx="752" cy="168" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="809" cy="54" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.1s" begin="1.9s" repeatCount="indefinite"/></circle><circle cx="589" cy="60" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.2s" begin="1.7s" repeatCount="indefinite"/></circle><circle cx="749" cy="106" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.7s" begin="0.2s" repeatCount="indefinite"/></circle><circle cx="658" cy="53" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.2s" begin="1.3s" repeatCount="indefinite"/></circle><circle cx="828" cy="139" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.9s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="745" cy="51" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.3s" begin="1.8s" repeatCount="indefinite"/></circle><circle cx="633" cy="23" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.3s" begin="2.1s" repeatCount="indefinite"/></circle><circle cx="583" cy="179" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.9s" begin="2.7s" repeatCount="indefinite"/></circle><circle cx="575" cy="155" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.2s" begin="2.8s" repeatCount="indefinite"/></circle><circle cx="642" cy="172" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.8s" begin="2.7s" repeatCount="indefinite"/></circle><circle cx="791" cy="141" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.0s" begin="1.9s" repeatCount="indefinite"/></circle>
+  <rect x="-300" y="0" width="220" height="196" fill="url(#shine)" transform="skewX(-20)">
+    <animate attributeName="x" values="-300;1200" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<g class="in">
+  <rect x="28" y="24" width="233" height="26" rx="13" fill="#6a4fc7"/>
+  <text x="44" y="42" class="tag">✅  PUBLICATION · ACCEPTED</text>
+</g>
+
+<g class="in">
+  <text x="30" y="84" class="t">Boundary-Guided LoRA Adaptation of SAM for Robust</text>
+  <text x="30" y="110" class="t">Cross-Dataset Polyp Segmentation</text>
+</g>
+<g class="in">
+  <text x="30" y="138" class="s">Segment Anything Model · LoRA fine-tuning · Boundary guidance · Medical image segmentation</text>
+</g>
+<g class="in">
+  <text x="30" y="170" class="m">🎉 Accepted at ICEEIS 2026 · Int. Conf. on Electrical, Electronics and Intelligent Systems</text>
+</g>
+
+</svg>

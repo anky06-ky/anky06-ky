@@ -1,11 +1,11 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a4fc7,100:b39ddb&height=210&section=header&text=Hi,%20I'm%20An%20K%E1%BB%B3%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%20%26%20Machine%20Learning%20Student%20%C2%B7%20Ho%20Chi%20Minh%20City&descAlignY=58&descSize=18" alt="header" />
+  <img src="./assets/header.svg" width="100%" alt="Hi, I'm An Kỳ — AI & Machine Learning Student" />
 </p>
 
 <p align="center">
   <a href="https://github.com/anky06-ky">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8E6FD1&center=true&vCenter=true&width=640&lines=Computer+Vision+%F0%9F%91%81%EF%B8%8F;Natural+Language+Processing+%F0%9F%92%AC;Generative+AI+%E2%9C%A8;Co-author+%40+arXiv+%7C+ISRSD+2026+%F0%9F%93%84;OLP+AI+2025+Contestant+%F0%9F%8F%86" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8E6FD1&center=true&vCenter=true&width=640&lines=Computer+Vision+%F0%9F%91%81%EF%B8%8F;Natural+Language+Processing+%F0%9F%92%AC;Generative+AI+%E2%9C%A8;Co-author+%40+ISRSD+2026+%C2%B7+ICEEIS+2026+%F0%9F%93%84;OLP+AI+2025+Contestant+%F0%9F%8F%86" alt="Typing SVG" />
   </a>
 </p>
 
@@ -25,7 +25,7 @@
 class AnKy:
     def __init__(self):
         self.role      = "AI & Machine Learning Student @ Van Lang University"
-        self.location  = "Ho Chi Minh City, Vietnam 🇻🇳"
+        self.location  = "Ho Chi Minh City, Vietnam"
         self.interests = ["Computer Vision", "NLP", "Generative AI", "Biomedical AI"]
         self.learning  = ["LLM agents", "Multimodal models", "MLOps"]
         self.motto     = "Turn research into things people actually use."
@@ -36,7 +36,8 @@ class AnKy:
 
 <img align="right" width="340" src="./assets/neural-net.svg" alt="animated neural network" />
 
-- 📄 **Co-author** of an arXiv paper on deep representation learning for single-cell clustering, presented at **ISRSD 2026**
+- 📄 **Co-author of 2 research papers** — a single-cell clustering benchmark (**ISRSD 2026**, arXiv) and SAM + LoRA polyp segmentation (accepted at **ICEEIS 2026**)
+- 🔬 Student researcher in Van Lang University's **NCKHSV** student scientific research program
 - 🏆 Competed in the **Vietnam Student AI Olympiad 2025** (Southern Region) with team *Crucial*
 - 🔭 Building AI projects across **vision, language and recommendation**
 - 🤝 Open to **internships, research and collaboration**
@@ -47,6 +48,8 @@ class AnKy:
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
 ## 🏆 Achievements & Publications
+
+### 📄 Publications
 
 <p align="center">
   <a href="https://arxiv.org/abs/2607.25288">
@@ -86,6 +89,21 @@ class AnKy:
 </details>
 
 <br/>
+
+<p align="center">
+  <img src="./assets/sam-card.svg" width="100%" alt="Boundary-Guided LoRA Adaptation of SAM for Robust Cross-Dataset Polyp Segmentation — accepted at ICEEIS 2026" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ICEEIS_2026-Accepted-2ea043?style=flat-square" />
+  <img src="https://img.shields.io/badge/Segment_Anything-LoRA-8e6fd1?style=flat-square" />
+  <img src="https://img.shields.io/badge/Medical_Imaging-Polyp_Segmentation-b39ddb?style=flat-square" />
+</p>
+
+> Adapts the **Segment Anything Model (SAM)** with **boundary-guided LoRA** fine-tuning for polyp segmentation that stays
+> robust across datasets. *Paper link coming soon.*
+
+### 🏅 Competitions
 
 <p align="center">
   <img src="./assets/olp-card.svg" width="100%" alt="Vietnam Student Artificial Intelligence Olympiad 2025 — Southern Region, Team Crucial" />
@@ -153,5 +171,5 @@ class AnKy:
 
 <!-- ============ FOOTER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b39ddb,100:6a4fc7&height=120&section=footer&animation=twinkling" alt="footer" />
+  <img src="./assets/footer.svg" width="100%" alt="footer" />
 </p>
