@@ -18,8 +18,8 @@
   .me { font:700 13.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#d1c4e9 }
   .m  { font:600 12px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#b39ddb }
   .tag { font:700 11px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#ffffff; letter-spacing:1.5px }
-  .in { }
-  @keyframes in { from {opacity:0; transform:translateY(8px)} to {opacity:1; transform:translateY(0)} }
+  .in { animation: in .9s ease-out both }
+  @keyframes in { from { opacity:0; transform:translateY(8px) } to { opacity:1; transform:translateY(0) } }
 </style>
 <rect x="2" y="2" width="876" height="210" rx="16" fill="url(#bg)" stroke="url(#border)" stroke-width="2.5"/>
 <g clip-path="url(#clip)">

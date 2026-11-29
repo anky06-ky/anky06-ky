@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate profile animations
 
 on:
   schedule:
@@ -13,8 +13,10 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v5
+
       - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:
@@ -23,10 +25,26 @@ jobs:
             dist/github-snake.svg?color_snake=#6a4fc7&color_dots=#ebedf0,#d1c4e9,#b39ddb,#8e6fd1,#6a4fc7
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#b39ddb&color_dots=#161b22,#3b2f63,#5a46a0,#8e6fd1,#b39ddb
 
+      - name: Generate 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/3d-contrib.json
+
+      # The snake action runs in Docker and leaves dist/ owned by root, so
+      # gather everything into a fresh folder instead of writing into dist/.
+      - name: Collect outputs
+        run: |
+          mkdir -p out
+          cp -r dist/. out/
+          cp profile-3d-contrib/*.svg out/ 2>/dev/null || echo "3D calendar was not generated"
+
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: out
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

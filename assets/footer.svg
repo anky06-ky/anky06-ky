@@ -1,49 +1,24 @@
-
-      <svg
-        width="854"
-        height="120"
-        xmlns="http://www.w3.org/2000/svg"
-        xmlns:xlink="http://www.w3.org/1999/xlink"
-        style="z-index:1;position:relative"
-        viewBox="0 0 854 120"
-      >
-        <style>
-      .text {   font-size: 70px;   font-weight: 700;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } .desc {   font-size: 20px;   font-weight: 500;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } path {   transform: rotate(180deg);   transform-origin: 50% 50%;  } 
-      .text, .desc {   animation: twinkling 4s ease-in-out infinite;  } @keyframes twinkling {   40% {     opacity: 1;   }   50% {     opacity: 0.5;   }   60% {     opacity: 1;   }   70% {     opacity: 0.5;   }   80% {     opacity: 1;   }  } 
-    </style>
-        <defs>
-              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#b39ddb"/><stop offset="100%" stop-color="#6a4fc7"/>
-              </linearGradient>
-            </defs>
-        
-      <g transform="translate(427, 60) scale(1, 1) translate(-427, -60)">
-        <path d="" fill="url(#linear)" opacity="0.4" >
-          <animate
-              attributeName="d"
-              dur="20s"
-              repeatCount="indefinite"
-              keyTimes="0;0.333;0.667;1"
-              calcmod="spline"
-              keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
-              begin="0s"
-              values="M0 0L 0 40Q 213.5 80 427 50T 854 75L 854 0 Z;M0 0L 0 65Q 213.5 80 427 60T 854 50L 854 0 Z;M0 0L 0 85Q 213.5 55 427 85T 854 50L 854 0 Z;M0 0L 0 40Q 213.5 80 427 50T 854 75L 854 0 Z">
-          </animate>
-        </path>
-        <path d="" fill="url(#linear)" opacity="0.4" >
-          <animate
-            attributeName="d"
-            dur="20s"
-            repeatCount="indefinite"
-            keyTimes="0;0.333;0.667;1"
-            calcmod="spline"
-            keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
-            begin="-10s"
-            values="M0 0L 0 55Q 213.5 100 427 70T 854 80L 854 0 Z;M0 0L 0 70Q 213.5 40 427 40T 854 60L 854 0 Z;M0 0L 0 65Q 213.5 45 427 70T 854 85L 854 0 Z;M0 0L 0 55Q 213.5 100 427 70T 854 80L 854 0 Z">
-          </animate>
-        </path>
-      </g>
-         
-        
-      </svg>
-    
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="170" viewBox="0 0 880 170">
+<defs>
+  <linearGradient id="wave" x1="0" x2="1">
+    <stop offset="0" stop-color="#b39ddb"/><stop offset="1" stop-color="#6a4fc7"/>
+  </linearGradient>
+  <linearGradient id="shimmer" x1="0" x2="1" gradientUnits="objectBoundingBox">
+    <stop offset="0" stop-color="#8e6fd1"/><stop offset=".4" stop-color="#8e6fd1"/>
+    <stop offset=".5" stop-color="#d1c4e9"/>
+    <stop offset=".6" stop-color="#8e6fd1"/><stop offset="1" stop-color="#8e6fd1"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="4s" repeatCount="indefinite"/>
+  </linearGradient>
+</defs>
+<style>
+  .big  { font:800 30px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:url(#shimmer) }
+  .mono { font:600 12px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#8e6fd1; letter-spacing:2.5px }
+  .beat { transform-box:fill-box; transform-origin:center; animation:beat 1.4s ease-in-out infinite }
+  @keyframes beat { 0%,40%,100% {transform:scale(1)} 20% {transform:scale(1.35)} }
+</style>
+<path d="M0 0 L0 40 Q 220 70 440 45 T 880 50 L880 0 Z" fill="url(#wave)" opacity="0.32"><animate attributeName="d" values="M0 0 L0 40 Q 220 70 440 45 T 880 50 L880 0 Z;M0 0 L0 58 Q 220 40 440 60 T 880 40 L880 0 Z;M0 0 L0 46 Q 220 62 440 36 T 880 62 L880 0 Z;M0 0 L0 40 Q 220 70 440 45 T 880 50 L880 0 Z" dur="14s" begin="0s" repeatCount="indefinite"/></path>
+<path d="M0 0 L0 26 Q 220 50 440 30 T 880 34 L880 0 Z" fill="url(#wave)" opacity="0.32"><animate attributeName="d" values="M0 0 L0 26 Q 220 50 440 30 T 880 34 L880 0 Z;M0 0 L0 36 Q 220 18 440 38 T 880 26 L880 0 Z;M0 0 L0 22 Q 220 40 440 20 T 880 42 L880 0 Z;M0 0 L0 26 Q 220 50 440 30 T 880 34 L880 0 Z" dur="11s" begin="-5s" repeatCount="indefinite"/></path>
+<circle cx="184" cy="124" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.7s" begin="1.8s" repeatCount="indefinite"/></circle><circle cx="129" cy="86" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.3s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="214" cy="97" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.0s" begin="2.3s" repeatCount="indefinite"/></circle><circle cx="82" cy="89" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.5s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="146" cy="98" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.6s" begin="0.7s" repeatCount="indefinite"/></circle><circle cx="107" cy="106" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.3s" begin="1.4s" repeatCount="indefinite"/></circle><circle cx="177" cy="92" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.2s" begin="1.4s" repeatCount="indefinite"/></circle><circle cx="690" cy="151" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.5s" begin="2.9s" repeatCount="indefinite"/></circle><circle cx="800" cy="111" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.5s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="807" cy="81" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="4.0s" begin="1.4s" repeatCount="indefinite"/></circle><circle cx="655" cy="79" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.8s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="799" cy="121" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.5s" begin="2.6s" repeatCount="indefinite"/></circle><circle cx="676" cy="96" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.3s" begin="1.4s" repeatCount="indefinite"/></circle><circle cx="743" cy="80" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.8s" begin="0.5s" repeatCount="indefinite"/></circle>
+<text x="440" y="112" text-anchor="middle" class="big">Thanks for visiting ✨</text>
+<text x="440" y="146" text-anchor="middle" class="mono">MADE WITH <tspan fill="#ff6b9d">♥</tspan> IN HO CHI MINH CITY</text>
+</svg>

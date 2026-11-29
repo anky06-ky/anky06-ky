@@ -21,18 +21,9 @@
 
 ## 🧑‍💻 About me
 
-```python
-class AnKy:
-    def __init__(self):
-        self.role      = "AI & Machine Learning Student @ Van Lang University"
-        self.location  = "Ho Chi Minh City, Vietnam"
-        self.interests = ["Computer Vision", "NLP", "Generative AI", "Biomedical AI"]
-        self.learning  = ["LLM agents", "Multimodal models", "MLOps"]
-        self.motto     = "Turn research into things people actually use."
-
-    def say_hi(self):
-        print("Thanks for dropping by — let's build something cool together! 🚀")
-```
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="class AnKy — AI & Machine Learning Student @ Van Lang University, Ho Chi Minh City. Interests: Computer Vision, NLP, Generative AI, Biomedical AI. Learning: LLM agents, multimodal models, MLOps. Motto: turn research into things people actually use." />
+</p>
 
 <img align="right" width="340" src="./assets/neural-net.svg" alt="animated neural network" />
 
@@ -134,14 +125,18 @@ class AnKy:
 
 ## 🚀 Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| 👁️ [**ConveyorVision**](https://github.com/anky06-ky/ConveyorVision) | Product classification on a conveyor belt using supervised machine learning | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?logo=opencv&logoColor=white) |
-| 🛒 [**UFM-Rec**](https://github.com/anky06-ky/UFM-Rec) | Recommender system for new products on e-commerce platforms | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| 💄 [**Lumibeauty_bot**](https://github.com/anky06-ky/Lumibeauty_bot) | AI chatbot that gives cosmetics & skincare advice | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| 🛡️ [**REDLINE (CSaCLAB)**](https://github.com/anky06-ky/CSaCLAB) | Programmable safety layer for autonomous DeFi agents on Solana | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) ![Solana](https://img.shields.io/badge/-Solana-9945FF?logo=solana&logoColor=white) |
-| 📝 [**AutoQuiz**](https://github.com/anky06-ky/AutoQuiz) | Turns any content into multiple-choice quizzes | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) |
-| 🌧️ [**rain-latency-optimization**](https://github.com/anky06-ky/rain-latency-optimization) | Optimization course project — latency optimization | ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?logo=jupyter&logoColor=white) |
+<p align="center">
+  <a href="https://github.com/anky06-ky/ConveyorVision"><img src="./assets/projects/conveyorvision.svg" width="48%" alt="ConveyorVision — product classification on a conveyor belt using supervised machine learning (Python, OpenCV)" /></a>
+  <a href="https://github.com/anky06-ky/UFM-Rec"><img src="./assets/projects/ufm-rec.svg" width="48%" alt="UFM-Rec — recommender system for new products on e-commerce platforms (Python)" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/anky06-ky/Lumibeauty_bot"><img src="./assets/projects/lumibeauty_bot.svg" width="48%" alt="Lumibeauty_bot — AI chatbot that gives cosmetics and skincare advice (Python)" /></a>
+  <a href="https://github.com/anky06-ky/CSaCLAB"><img src="./assets/projects/csaclab.svg" width="48%" alt="REDLINE (CSaCLAB) — programmable safety layer for autonomous DeFi agents on Solana (TypeScript, Solana)" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/anky06-ky/AutoQuiz"><img src="./assets/projects/autoquiz.svg" width="48%" alt="AutoQuiz — turns any content into multiple-choice quizzes (JavaScript)" /></a>
+  <a href="https://github.com/anky06-ky/rain-latency-optimization"><img src="./assets/projects/rain-latency-optimization.svg" width="48%" alt="rain-latency-optimization — optimization course project on latency optimization (Jupyter)" /></a>
+</p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
@@ -157,7 +152,7 @@ class AnKy:
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=anky06-ky&bg_color=0d1117&color=c9d1d9&line=8e6fd1&point=b39ddb&area=true&area_color=6a4fc7&hide_border=true" />
+  <img width="100%" src="https://raw.githubusercontent.com/anky06-ky/anky06-ky/output/profile-3d-purple.svg" alt="3D contribution calendar" />
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>

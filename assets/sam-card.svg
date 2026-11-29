@@ -18,8 +18,8 @@
   .me { font:700 13.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#d1c4e9 }
   .m  { font:600 12px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#b39ddb }
   .tag { font:700 11px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#ffffff; letter-spacing:1.5px }
-  .in { }
-  @keyframes in { from {opacity:0; transform:translateY(8px)} to {opacity:1; transform:translateY(0)} }
+  .in { animation: in .9s ease-out both }
+  @keyframes in { from { opacity:0; transform:translateY(8px) } to { opacity:1; transform:translateY(0) } }
 </style>
 <rect x="2" y="2" width="876" height="222" rx="16" fill="url(#bg)" stroke="url(#border)" stroke-width="2.5"/>
 <g clip-path="url(#clip)">
@@ -33,15 +33,15 @@
   <text x="44" y="42" class="tag">📄  PUBLICATION · ICEEIS 2026</text>
 </g>
 
-<g class="in">
+<g class="in" style="animation-delay:.2s">
   <text x="30" y="84" class="t">Boundary-Guided LoRA Adaptation of SAM for Robust</text>
   <text x="30" y="110" class="t">Cross-Dataset Polyp Segmentation</text>
 </g>
-<g class="in">
+<g class="in" style="animation-delay:.45s">
   <text x="30" y="140" class="s">Nguyen Thanh Phong, <tspan class="me">Tran An Ky</tspan>, Nguyen Nguyen Khoi, Nguyen Thi Xuan Huong, Ngo Phuc Nhan,</text>
   <text x="30" y="160" class="s">Vo Nguyen Quoc Bao, Ngo Hoang Tu, Nguyen Thai Anh</text>
 </g>
-<g class="in">
+<g class="in" style="animation-delay:.7s">
   <text x="30" y="196" class="m">🎤 Presented at ICEEIS 2026 · Ho Chi Minh City, Nov 26–27, 2026 · Paper No. 181</text>
 </g>
 
