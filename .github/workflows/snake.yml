@@ -2,7 +2,9 @@ name: Generate profile animations
 
 on:
   schedule:
-    - cron: "0 0 * * *" # every day at 00:00 UTC
+    # 11:30 AM and 21:30 PM UTC+7 (after daily practice log commits, avoiding 00:00 UTC peak queue)
+    - cron: "30 4 * * *"
+    - cron: "30 14 * * *"
   workflow_dispatch:
   push:
     branches: [main]

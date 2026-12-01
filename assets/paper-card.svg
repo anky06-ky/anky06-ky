@@ -1,47 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="214" viewBox="0 0 880 214">
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="252" viewBox="0 0 590 252">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#15102a"/><stop offset="1" stop-color="#0d1117"/>
+    <stop offset="0" stop-color="#171133"/><stop offset="1" stop-color="#0d1117"/>
   </linearGradient>
   <linearGradient id="border" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
-    <stop offset="0" stop-color="#6a4fc7"/><stop offset=".5" stop-color="#d1c4e9"/><stop offset="1" stop-color="#6a4fc7"/>
-    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="6s" repeatCount="indefinite"/>
+    <stop offset="0" stop-color="#6a4fc7"/><stop offset=".35" stop-color="#d1c4e9"/>
+    <stop offset=".55" stop-color="#67e8f9" stop-opacity=".75"/><stop offset=".75" stop-color="#8e6fd1"/><stop offset="1" stop-color="#6a4fc7"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="7s" repeatCount="indefinite"/>
   </linearGradient>
   <linearGradient id="shine" x1="0" x2="1">
-    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".075"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
   </linearGradient>
-  <clipPath id="clip"><rect x="2" y="2" width="876" height="210" rx="16"/></clipPath>
+  <clipPath id="clip"><rect x="2" y="2" width="586" height="248" rx="16"/></clipPath>
 </defs>
 <style>
-  .t  { font:700 19px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#ffffff }
-  .s  { font:400 13.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#c9d1d9 }
-  .me { font:700 13.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#d1c4e9 }
-  .m  { font:600 12px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#b39ddb }
-  .tag { font:700 11px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#ffffff; letter-spacing:1.5px }
-  .in { animation: in .9s ease-out both }
-  @keyframes in { from { opacity:0; transform:translateY(8px) } to { opacity:1; transform:translateY(0) } }
+  .tag  { font:700 10.5px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#ffffff; letter-spacing:1.3px }
+  .t    { font:700 17.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#ffffff }
+  .sub  { font:400 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#b1bac4 }
+  .s    { font:400 12px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#9ea7b3 }
+  .me   { font:700 12px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#d1c4e9 }
+  .pill { font:700 10.5px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace }
+  .go   { font:700 18px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#b39ddb; animation:bob 2s ease-in-out infinite }
+  @keyframes bob { 0%,100% {transform:translate(0,0)} 50% {transform:translate(3px,-3px)} }
+  .in { animation: in .5s ease-out }
+  @keyframes in { from { opacity:.85; transform:translateY(4px) } to { opacity:1; transform:translateY(0) } }
 </style>
-<rect x="2" y="2" width="876" height="210" rx="16" fill="url(#bg)" stroke="url(#border)" stroke-width="2.5"/>
+<rect x="2" y="2" width="586" height="248" rx="16" fill="url(#bg)"/>
 <g clip-path="url(#clip)">
-  <circle cx="861" cy="65" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.8s" begin="1.5s" repeatCount="indefinite"/></circle><circle cx="659" cy="145" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.3s" begin="2.1s" repeatCount="indefinite"/></circle><circle cx="817" cy="21" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.7s" begin="1.8s" repeatCount="indefinite"/></circle><circle cx="715" cy="105" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="1.5s" repeatCount="indefinite"/></circle><circle cx="828" cy="64" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.2s" begin="0.8s" repeatCount="indefinite"/></circle><circle cx="660" cy="111" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.8s" repeatCount="indefinite"/></circle><circle cx="827" cy="17" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.6s" begin="0.1s" repeatCount="indefinite"/></circle><circle cx="730" cy="156" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.2s" begin="0.9s" repeatCount="indefinite"/></circle><circle cx="753" cy="149" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="2.0s" repeatCount="indefinite"/></circle><circle cx="810" cy="27" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.8s" begin="2.2s" repeatCount="indefinite"/></circle><circle cx="763" cy="38" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.5s" begin="2.9s" repeatCount="indefinite"/></circle><circle cx="868" cy="185" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.9s" begin="2.5s" repeatCount="indefinite"/></circle><circle cx="599" cy="146" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.9s" begin="2.1s" repeatCount="indefinite"/></circle><circle cx="769" cy="35" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.5s" begin="0.8s" repeatCount="indefinite"/></circle><circle cx="809" cy="198" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.0s" begin="1.6s" repeatCount="indefinite"/></circle><circle cx="688" cy="164" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
-  <rect x="-300" y="0" width="220" height="214" fill="url(#shine)" transform="skewX(-20)">
-    <animate attributeName="x" values="-300;1200" dur="4.5s" repeatCount="indefinite"/>
+  <circle cx="484" cy="71" r="1.9" fill="#d1c4e9"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.7s" begin="-2.8s" repeatCount="indefinite"/></circle><circle cx="495" cy="171" r="0.9" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.9s" begin="-0.6s" repeatCount="indefinite"/></circle><circle cx="367" cy="164" r="0.9" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.2s" begin="-2.4s" repeatCount="indefinite"/></circle><circle cx="441" cy="199" r="1.2" fill="#b39ddb"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.2s" begin="-1.5s" repeatCount="indefinite"/></circle><circle cx="402" cy="42" r="1.5" fill="#d1c4e9"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.0s" begin="-2.4s" repeatCount="indefinite"/></circle><circle cx="543" cy="160" r="0.9" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.8s" begin="-1.2s" repeatCount="indefinite"/></circle><circle cx="357" cy="145" r="1.5" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.0s" begin="-0.9s" repeatCount="indefinite"/></circle><circle cx="367" cy="126" r="1.5" fill="#b39ddb"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.5s" begin="-2.9s" repeatCount="indefinite"/></circle><circle cx="379" cy="127" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.8s" begin="-3.6s" repeatCount="indefinite"/></circle><circle cx="497" cy="222" r="1.9" fill="#b39ddb"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.1s" begin="-2.6s" repeatCount="indefinite"/></circle><circle cx="408" cy="98" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.0s" begin="-0.3s" repeatCount="indefinite"/></circle><circle cx="402" cy="208" r="1.9" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.4s" begin="-2.3s" repeatCount="indefinite"/></circle><circle cx="347" cy="142" r="1.5" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="-0.5s" repeatCount="indefinite"/></circle><circle cx="427" cy="87" r="1.5" fill="#d1c4e9"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.3s" begin="-1.7s" repeatCount="indefinite"/></circle>
+  <g opacity=".38"><line x1="505" y1="92" x2="534" y2="78" stroke="#8e6fd1" stroke-width="1"/><line x1="534" y1="78" x2="546" y2="108" stroke="#67e8f9" stroke-width="1"/><line x1="505" y1="92" x2="516" y2="122" stroke="#8e6fd1" stroke-width="1"/><line x1="516" y1="122" x2="546" y2="108" stroke="#b39ddb" stroke-width="1"/><line x1="534" y1="78" x2="558" y2="86" stroke="#b39ddb" stroke-width="1"/><circle cx="505" cy="92" r="5.5" fill="#b39ddb"><animate attributeName="r" values="4.5;7.2;4.5" dur="3.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="534" cy="78" r="5.5" fill="#67e8f9"><animate attributeName="r" values="4.5;7.2;4.5" dur="3.2s" begin="0.5s" repeatCount="indefinite"/></circle><circle cx="546" cy="108" r="5.5" fill="#d1c4e9"><animate attributeName="r" values="4.5;7.2;4.5" dur="3.2s" begin="0.9s" repeatCount="indefinite"/></circle><circle cx="516" cy="122" r="5.5" fill="#8e6fd1"><animate attributeName="r" values="4.5;7.2;4.5" dur="3.2s" begin="1.4s" repeatCount="indefinite"/></circle><circle cx="558" cy="86" r="5.5" fill="#b39ddb"><animate attributeName="r" values="4.5;7.2;4.5" dur="3.2s" begin="1.8s" repeatCount="indefinite"/></circle></g>
+  <rect x="-260" y="0" width="180" height="252" fill="url(#shine)" transform="skewX(-20)">
+    <animate attributeName="x" values="-260;900" dur="5.2s" begin="0.0s" repeatCount="indefinite"/>
   </rect>
 </g>
 <g class="in">
-  <rect x="28" y="24" width="207" height="26" rx="13" fill="#6a4fc7"/>
-  <text x="44" y="42" class="tag">📄  PUBLICATION · arXiv</text>
+  <rect x="26" y="22" width="279" height="24" rx="12" fill="#6a4fc7"/>
+  <text x="40" y="38" class="tag">📄 PUBLICATION · arXiv · ISRSD 2026</text>
+  <text x="566" y="38" text-anchor="end" class="go">↗</text>
 </g>
-
-<g class="in" style="animation-delay:.2s">
-  <text x="30" y="84" class="t">When Does Deep Representation Learning Help Single-Cell Clustering?</text>
-  <text x="30" y="110" class="t">A Sensitivity-Aware Diagnostic Benchmark for Biomedical AI Pipelines</text>
+<g class="in" style="animation-delay:.18s">
+  <text x="26" y="84" class="t">When Does Deep Representation Learning</text><text x="26" y="108" class="t">Help Single-Cell Clustering?</text>
 </g>
-<g class="in" style="animation-delay:.45s">
-  <text x="30" y="140" class="s">Nguyen Thanh Phong, Truong Viet Vu, Nguyen Ha Thu, <tspan class="me">Tran An Ky</tspan>, Tran Hoang Thong, Le Pham Thuy Hien, Nguyen Thai Anh</text>
+<g class="in" style="animation-delay:.32s">
+  <text x="26" y="138" class="sub">Benchmark of 9 pipelines on 10 scRNA-seq datasets (PCA vs AE/VAE/scVI)</text>
 </g>
-<g class="in" style="animation-delay:.7s">
-  <text x="30" y="182" class="m">🎤 Presented at ISRSD 2026 · Ibn Tofail University, Morocco   │   arXiv:2607.25288 · cs.LG · q-bio.GN</text>
+<g class="in" style="animation-delay:.46s">
+  <text x="26" y="164" class="s">Nguyen Thanh Phong, Truong Viet Vu, Nguyen Ha Thu, <tspan class="me">Tran An Ky</tspan>,</text><text x="26" y="182" class="s">Tran Hoang Thong, Le Pham Thuy Hien, Nguyen Thai Anh · Morocco</text>
 </g>
-
+<g class="in" style="animation-delay:.6s">
+  <rect x="26" y="206" width="130" height="24" rx="12" fill="#B31B1B"/><text x="91" y="222" text-anchor="middle" class="pill" fill="#ffffff">arXiv:2607.25288</text><rect x="164" y="206" width="89" height="24" rx="12" fill="#6a4fc7"/><text x="209" y="222" text-anchor="middle" class="pill" fill="#ffffff">ISRSD 2026</text><rect x="261" y="206" width="130" height="24" rx="12" fill="#3b2f63"/><text x="327" y="222" text-anchor="middle" class="pill" fill="#d1c4e9">cs.LG · q-bio.GN</text>
+</g>
+<rect x="2" y="2" width="586" height="248" rx="16" fill="none" stroke="url(#border)" stroke-width="2.2"/>
 </svg>

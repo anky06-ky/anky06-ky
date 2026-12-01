@@ -1,46 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#15102a"/><stop offset="1" stop-color="#0d1117"/>
+    <stop offset="0" stop-color="#171133"/><stop offset="1" stop-color="#0d1117"/>
   </linearGradient>
   <linearGradient id="border" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
-    <stop offset="0" stop-color="#6a4fc7"/><stop offset=".5" stop-color="#d1c4e9"/><stop offset="1" stop-color="#6a4fc7"/>
-    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="6s" repeatCount="indefinite"/>
+    <stop offset="0" stop-color="#6a4fc7"/><stop offset=".35" stop-color="#d1c4e9"/>
+    <stop offset=".55" stop-color="#67e8f9" stop-opacity=".75"/><stop offset=".75" stop-color="#8e6fd1"/><stop offset="1" stop-color="#6a4fc7"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="7s" repeatCount="indefinite"/>
   </linearGradient>
   <linearGradient id="shine" x1="0" x2="1">
-    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".075"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
   </linearGradient>
-  <clipPath id="clip"><rect x="2" y="2" width="876" height="172" rx="16"/></clipPath>
+  <clipPath id="clip"><rect x="2" y="2" width="1196" height="122" rx="16"/></clipPath>
 </defs>
 <style>
-  .t  { font:700 19px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#ffffff }
-  .s  { font:400 13.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#c9d1d9 }
-  .me { font:700 13.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#d1c4e9 }
-  .m  { font:600 12px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#b39ddb }
-  .tag { font:700 11px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#ffffff; letter-spacing:1.5px }
-  .in { animation: in .9s ease-out both }
-  @keyframes in { from { opacity:0; transform:translateY(8px) } to { opacity:1; transform:translateY(0) } }
+  .tag  { font:700 10.5px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#ffffff; letter-spacing:1.4px }
+  .t    { font:700 19.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#ffffff }
+  .s    { font:400 13.5px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#c9d1d9 }
+  .m    { font:600 12px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#b39ddb }
+  .me   { font:700 12px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#d1c4e9 }
+  .in { animation: in .5s ease-out }
+  @keyframes in { from { opacity:.85; transform:translateY(4px) } to { opacity:1; transform:translateY(0) } }
 </style>
-<rect x="2" y="2" width="876" height="172" rx="16" fill="url(#bg)" stroke="url(#border)" stroke-width="2.5"/>
+<rect x="2" y="2" width="1196" height="122" rx="16" fill="url(#bg)"/>
 <g clip-path="url(#clip)">
-  <circle cx="791" cy="141" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.0s" begin="1.9s" repeatCount="indefinite"/></circle><circle cx="656" cy="126" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.6s" begin="1.3s" repeatCount="indefinite"/></circle><circle cx="701" cy="136" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.2s" begin="2.5s" repeatCount="indefinite"/></circle><circle cx="709" cy="107" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.7s" begin="0.1s" repeatCount="indefinite"/></circle><circle cx="817" cy="84" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.5s" begin="1.4s" repeatCount="indefinite"/></circle><circle cx="787" cy="109" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.4s" begin="0.7s" repeatCount="indefinite"/></circle><circle cx="869" cy="75" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.5s" begin="2.2s" repeatCount="indefinite"/></circle><circle cx="732" cy="108" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.1s" begin="3.0s" repeatCount="indefinite"/></circle><circle cx="667" cy="124" r="1.3" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.8s" begin="0.5s" repeatCount="indefinite"/></circle><circle cx="618" cy="116" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.3s" begin="2.2s" repeatCount="indefinite"/></circle><circle cx="598" cy="46" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.7s" begin="2.9s" repeatCount="indefinite"/></circle><circle cx="655" cy="148" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="2.3s" begin="0.8s" repeatCount="indefinite"/></circle><circle cx="637" cy="143" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.7s" begin="2.4s" repeatCount="indefinite"/></circle><circle cx="673" cy="158" r="1.7" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.8s" begin="1.3s" repeatCount="indefinite"/></circle><circle cx="643" cy="95" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.1s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="851" cy="112" r="1" fill="#d1c4e9"><animate attributeName="opacity" values="0;1;0" dur="3.5s" begin="2.6s" repeatCount="indefinite"/></circle>
-  <rect x="-300" y="0" width="220" height="176" fill="url(#shine)" transform="skewX(-20)">
-    <animate attributeName="x" values="-300;1200" dur="4.5s" repeatCount="indefinite"/>
+  <circle cx="903" cy="45" r="0.9" fill="#b39ddb"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.3s" begin="-1.4s" repeatCount="indefinite"/></circle><circle cx="1176" cy="42" r="1.9" fill="#b39ddb"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.1s" begin="-1.4s" repeatCount="indefinite"/></circle><circle cx="1079" cy="53" r="0.9" fill="#d1c4e9"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.5s" begin="-2.6s" repeatCount="indefinite"/></circle><circle cx="1180" cy="41" r="1.5" fill="#d1c4e9"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.6s" begin="-0.6s" repeatCount="indefinite"/></circle><circle cx="1142" cy="23" r="1.2" fill="#b39ddb"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.0s" begin="-0.9s" repeatCount="indefinite"/></circle><circle cx="1100" cy="51" r="0.9" fill="#b39ddb"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.6s" begin="-1.8s" repeatCount="indefinite"/></circle><circle cx="1092" cy="23" r="1.2" fill="#b39ddb"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.2s" begin="-3.3s" repeatCount="indefinite"/></circle><circle cx="1161" cy="98" r="1.2" fill="#b39ddb"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.0s" begin="-1.6s" repeatCount="indefinite"/></circle><circle cx="936" cy="48" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.2s" begin="-0.4s" repeatCount="indefinite"/></circle><circle cx="1164" cy="109" r="1.5" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.1s" begin="-1.4s" repeatCount="indefinite"/></circle><circle cx="1066" cy="48" r="1.9" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.1s" begin="-1.8s" repeatCount="indefinite"/></circle><circle cx="1025" cy="91" r="1.5" fill="#b39ddb"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.1s" begin="-0.5s" repeatCount="indefinite"/></circle><circle cx="1154" cy="89" r="0.9" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.4s" begin="-3.0s" repeatCount="indefinite"/></circle><circle cx="1155" cy="19" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.1s" begin="-2.0s" repeatCount="indefinite"/></circle><circle cx="952" cy="88" r="1.9" fill="#d1c4e9"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.5s" begin="-1.7s" repeatCount="indefinite"/></circle><circle cx="1100" cy="58" r="1.9" fill="#d1c4e9"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.8s" begin="-1.9s" repeatCount="indefinite"/></circle><circle cx="1028" cy="66" r="1.9" fill="#b39ddb"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.7s" begin="-2.5s" repeatCount="indefinite"/></circle><circle cx="878" cy="72" r="0.9" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.8s" begin="-0.9s" repeatCount="indefinite"/></circle>
+  <rect x="-280" y="0" width="220" height="126" fill="url(#shine)" transform="skewX(-20)">
+    <animate attributeName="x" values="-280;1550" dur="5.5s" repeatCount="indefinite"/>
   </rect>
 </g>
-<g class="in">
-  <rect x="28" y="24" width="139" height="26" rx="13" fill="#6a4fc7"/>
-  <text x="44" y="42" class="tag">🏆  COMPETITION</text>
+<!-- Animated Trophy Medallion -->
+<g transform="translate(64, 63)">
+  <circle cx="0" cy="0" r="30" fill="none" stroke="#b39ddb" stroke-width="2">
+    <animate attributeName="r" values="28;42" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".75;0" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="0" cy="0" r="30" fill="#6a4fc7" fill-opacity=".34" stroke="#8e6fd1" stroke-width="1.6"/>
+  <text x="0" y="10" text-anchor="middle" font-size="28">🏆</text>
 </g>
-
-<g class="in" style="animation-delay:.2s">
-  <text x="30" y="86" class="t">Vietnam Student Artificial Intelligence Olympiad 2025 — Southern Region</text>
+<g class="in" style="animation-delay:.12s">
+  <text x="118" y="46" class="t">Vietnam Student Artificial Intelligence Olympiad 2025 — Southern Region</text>
+  <text x="118" y="72" class="s">Olympic Trí tuệ nhân tạo sinh viên Việt Nam · Vietnam Association for Information Processing (VAIP)</text>
+  <text x="118" y="98" class="m">👥 Team <tspan class="me">Crucial</tspan> · Van Lang University · Nguyen Thanh Phong, <tspan class="me">Tran An Ky</tspan>, Nguyen Ha Thu</text>
 </g>
-<g class="in" style="animation-delay:.45s">
-  <text x="30" y="114" class="s">Olympic Trí tuệ nhân tạo sinh viên Việt Nam · Vietnam Association for Information Processing (VAIP)</text>
+<g class="in" style="animation-delay:.3s">
+  <rect x="978" y="47" width="194" height="32" rx="16" fill="#6a4fc7" fill-opacity=".85"/>
+  <text x="1075" y="67" text-anchor="middle" class="tag">🏅 OLP AI · 2025</text>
 </g>
-<g class="in" style="animation-delay:.7s">
-  <text x="30" y="148" class="m">👥 Team <tspan class="me">Crucial</tspan> · Van Lang University · Nguyen Thanh Phong, Tran An Ky, Nguyen Ha Thu</text>
-</g>
-
+<rect x="2" y="2" width="1196" height="122" rx="16" fill="none" stroke="url(#border)" stroke-width="2.2"/>
 </svg>
