@@ -112,9 +112,9 @@
 ## 📊 GitHub analytics & activity landscape
 
 <p align="center">
-  <img height="134" src="https://github-readme-stats.vercel.app/api?username=anky06-ky&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8e6fd1&icon_color=b39ddb&text_color=c9d1d9&count_private=true&include_all_commits=true&card_width=400" alt="GitHub Stats" />
-  <img height="134" src="https://streak-stats.demolab.com?user=anky06-ky&hide_border=true&background=0d1117&ring=8e6fd1&fire=b39ddb&currStreakLabel=8e6fd1&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff&card_width=410&card_height=195" alt="GitHub Streak" />
-  <img height="134" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anky06-ky&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=8e6fd1&text_color=c9d1d9&card_width=315" alt="Top Languages" />
+  <img width="33.8%" src="https://raw.githubusercontent.com/anky06-ky/anky06-ky/output/stats-card.svg" alt="GitHub Stats" />
+  <img width="34.6%" src="https://raw.githubusercontent.com/anky06-ky/anky06-ky/output/streak-card.svg" alt="GitHub Streak" />
+  <img width="30.4%" src="https://raw.githubusercontent.com/anky06-ky/anky06-ky/output/langs-card.svg" alt="Top Languages" />
 </p>
 
 <p align="center">

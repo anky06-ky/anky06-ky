@@ -2,9 +2,10 @@ name: Generate profile animations
 
 on:
   schedule:
-    # 11:30 AM and 21:30 PM UTC+7 (after daily practice log commits, avoiding 00:00 UTC peak queue)
-    - cron: "30 4 * * *"
-    - cron: "30 14 * * *"
+    # Off-peak minutes: 09:47, 13:53, 18:41 UTC+7 (after leet_code daily log runs)
+    - cron: "47 2 * * *"
+    - cron: "53 6 * * *"
+    - cron: "41 11 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -42,6 +43,12 @@ jobs:
           mkdir -p out
           cp -r dist/. out/
           cp profile-3d-contrib/*.svg out/ 2>/dev/null || echo "3D calendar was not generated"
+
+      - name: Generate self-hosted animated analytics cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/gen_stats.py out
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
